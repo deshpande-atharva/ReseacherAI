@@ -1,0 +1,11 @@
+# Requirements for Research Assistant Agentic System
+crewai==0.1.0
+langchain==0.1.0
+langchain-community==0.1.0
+duckduckgo-search==3.9.0
+wikipedia-api==0.6.0
+requests==2.31.0
+beautifulsoup4==4.12.2
+pydantic==2.5.0
+python-dotenv==1.0.0
+openai==1.0.0
